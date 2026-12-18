@@ -6,7 +6,7 @@ Chrome Manifest V3 · MIT · 离线运行 · 无账号、无遥测功能
 
 ![UI Destroyer 测试面板](docs/preview.png)
 
-## 30 秒体验
+## 体验
 
 双击 [demo/index.html](demo/index.html)，点击右上角 **打开测试面板 → DESTROY PAGE**。演示页使用虚构商店数据，故意保留了固定宽度、单行文字、裁切和缺失图片回退等问题。演示面板和插件使用同一套检测代码。
 
