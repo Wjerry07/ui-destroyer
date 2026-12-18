@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forma — UI Destroyer Playground</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside data-ud-ignore lang="zh-CN" dir="ltr">
+  <div class="wrap">
+    <b><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M0 10l7-1L5 2l6 5 5-7v8l8-2-6 6 6 5-8-1 1 8-6-6-5 6 1-8-7 1 5-4z"/></svg>UI Destroyer</b>
+    <span>测试场 · 试试超长用户名、数字膨胀和图片失效</span>
+    <button id="ud-launch">打开测试面板 &nbsp; ↗</button>
+  </div>
+</aside>
+<header>
+  <div class="wrap mast">
+    <a href="#overview" class="brand"><svg width="34" height="34" viewBox="0 0 36 36"><path fill="currentColor" d="M2 17 11 2h24l-9 15zm0 17 9-15h14l-9 15z"/></svg>Forma</a>
+    <nav><a href="#overview" class="selected">Overview</a><a href="#products">Products</a><a href="#orders">Orders</a></nav>
+    <div class="identity"><img src="avatar.svg" alt="Profile" width="36" height="36"><div><strong class="username" data-username>Alex Morgan</strong><small>Store owner</small></div></div>
+  </div>
+</header>
+<main class="wrap" id="overview">
+  <div class="row intro">
+    <h1>Store overview</h1>
+    <div class="actions">
+      <label class="range"><i data-icon="calendar"></i><select id="period" aria-label="Reporting period"><option value="7">Last 7 days</option><option value="14">Last 14 days</option><option value="30" selected>Last 30 days</option></select><i data-icon="down"></i></label>
+      <button class="dark" id="export"><i data-icon="export"></i>Export CSV</button>
+    </div>
+  </div>
+  <section id="metrics" aria-label="Key metrics"></section>
+  <div class="panels">
+    <section class="card graph">
+      <div class="row"><h2>Revenue</h2><div class="legend"><span>This period</span><span>Previous</span></div></div>
+      <div id="chart"></div>
+    </section>
+    <section class="card products" id="products">
+      <div class="row"><h2>Top products</h2><button id="rank">Revenue <i data-icon="sort"></i></button></div>
+      <div id="items"></div>
+    </section>
+  </div>
+  <section id="orders" class="card orders">
+    <div class="row"><h2>Recent orders</h2><button id="more">View all <i data-icon="right"></i></button></div>
+    <div class="scroll"><table>
+      <thead><tr><th>Order</th><th>Customer</th><th>Product</th><th>Date</th><th>Status</th><th>Amount</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+  </section>
+  <footer>Forma &nbsp; / &nbsp; Sample store · Fictional data</footer>
+</main>
+<script src="store.js"></script>
+<script src="../extension/detect.js"></script>
+<script src="../extension/engine.js"></script>
+<script src="../extension/report.js"></script>
+<script src="../extension/panel.js"></script>
+<script src="../extension/preview.js"></script>
+</body>
+</html>

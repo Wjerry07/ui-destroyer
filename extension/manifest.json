@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "UI Destroyer",
+  "version": "0.1.0",
+  "description": "在当前网页模拟极端内容，定位布局异常，导出 AI 修复报告与 Playwright 测试。",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "icons": {
+    "16": "16.png",
+    "48": "48.png",
+    "128": "128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "UI Destroyer"
+  }
+}
