@@ -2,7 +2,7 @@
 
 **给网页加压，定位布局异常，把复现条件交给 AI 或 Playwright。**
 
-Chrome Manifest V3 · MIT · 离线运行 · 无账号、无遥测、无付费功能
+Chrome Manifest V3 · MIT · 离线运行 · 无账号、无遥测功能
 
 ![UI Destroyer 测试面板](docs/preview.png)
 
